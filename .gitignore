@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+.venv/
+.envrc
+.env.* 
+.DS_Store
+report.pdf
+*.sqlite3
+.streamlit/

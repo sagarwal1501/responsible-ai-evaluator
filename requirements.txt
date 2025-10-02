@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+altair
+transformers
+torch
+scikit-learn
+reportlab
+openai
